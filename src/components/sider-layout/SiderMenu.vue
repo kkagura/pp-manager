@@ -9,7 +9,10 @@
         :key="menu.path"
         @click="handleMenuClick(menu)"
       >
-        <template v-if="menu.meta?.icon">
+        <el-icon v-if="menu.meta.iconComponent">
+          <component :is="menu.meta.iconComponent" />
+        </el-icon>
+        <template v-else-if="menu.meta.icon">
           <Iconfont :icon-name="menu.meta.icon"></Iconfont>
         </template>
       </div>
@@ -41,6 +44,8 @@ const isMenuActive = (menu: RouteRecordRaw) => {
 </script>
 <style scoped lang="less">
 .sider-menu-container {
+  height: 100%;
+  overflow-y: auto;
   font-size: 22px;
   width: 56px;
   .menu-list {

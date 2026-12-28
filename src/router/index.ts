@@ -2,6 +2,7 @@
 import pinia from "@/store";
 import { useAuthStore } from "@/store/auth";
 import { getAccessToken } from "@/request";
+import { Sunrise } from "@element-plus/icons-vue";
 
 export const siderRoutes = [
   {
@@ -123,6 +124,17 @@ export const siderRoutes = [
       icon: "icon-xitonggongju-tuchuanggongju",
       menu: true,
       requiresAuth: true,
+    },
+  },
+  {
+    name: "ShoulderBreak",
+    path: "/shoulder-break",
+    component: () => import("../views/shoulder-break/ShoulderBreak.vue"),
+    meta: {
+      title: "肩颈放松",
+      iconComponent: Sunrise,
+      menu: true,
+      requiresAuth: false,
     },
   },
   {
