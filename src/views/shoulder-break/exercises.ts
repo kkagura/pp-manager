@@ -1,4 +1,4 @@
-// 素材来自《肩颈放松动作说明》。x 为原图中各动作插图的左边界。
+// x 为 exercises.png 中各动作插图的左边界（像素）。
 export const exercises = [
   {
     title: "肩部绕环",

@@ -61,7 +61,7 @@
 
 <script setup lang="ts">
 import { computed, ref } from "vue";
-import illustration from "../../../肩颈放松动作说明/images/肩颈放松五动作示意图.png";
+import illustration from "./exercises.png";
 import { exercises } from "./exercises";
 
 const current = ref(0);
