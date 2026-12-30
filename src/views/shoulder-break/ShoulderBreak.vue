@@ -7,6 +7,7 @@
     </PageHeader>
     <PageContent>
       <main class="guide">
+        <CheckInPanel />
         <p>久坐工作时，可以每隔约 1 小时活动一轮。保持自然呼吸，动作轻缓，不舒服就减小幅度或跳过。</p>
         <p class="warning">
           <strong>请勿用手拉压头颈。</strong>
@@ -63,6 +64,7 @@
 import { computed, ref } from "vue";
 import illustration from "./exercises.png";
 import { exercises } from "./exercises";
+import CheckInPanel from "./CheckInPanel.vue";
 
 const current = ref(0);
 const active = computed(() => exercises[current.value]);
